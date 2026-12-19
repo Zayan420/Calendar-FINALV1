@@ -1,0 +1,159 @@
+{
+  "year": 2026,
+  "source": "জনপ্রশাসন মন্ত্রণালয়ের ২০২৬ সালের ছুটির প্রজ্ঞাপন (৯ নভেম্বর ২০২৫) ও বাংলাদেশ ব্যাংকের তালিকা অনুযায়ী। ধর্মীয় তারিখ চাঁদ দেখার উপর পরিবর্তন হতে পারে — প্রজ্ঞাপনের সাথে মিলিয়ে নিন।",
+  "holidays": [
+    {
+      "date": "2026-02-04",
+      "key": "shab_e_barat",
+      "name": "শবে বরাত",
+      "type": "muslim"
+    },
+    {
+      "date": "2026-03-17",
+      "key": "shab_e_qadr",
+      "name": "শবে কদর",
+      "type": "muslim"
+    },
+    {
+      "date": "2026-03-19",
+      "key": "eid_fitr",
+      "name": "ঈদুল ফিতর ছুটি",
+      "type": "muslim"
+    },
+    {
+      "date": "2026-03-20",
+      "key": "eid_fitr",
+      "name": "ঈদুল ফিতর ছুটি",
+      "type": "muslim"
+    },
+    {
+      "date": "2026-03-21",
+      "key": "eid_fitr",
+      "name": "ঈদুল ফিতর ছুটি",
+      "type": "muslim"
+    },
+    {
+      "date": "2026-03-22",
+      "key": "eid_fitr",
+      "name": "ঈদুল ফিতর ছুটি",
+      "type": "muslim"
+    },
+    {
+      "date": "2026-03-23",
+      "key": "eid_fitr",
+      "name": "ঈদুল ফিতর ছুটি",
+      "type": "muslim"
+    },
+    {
+      "date": "2026-04-13",
+      "key": "chaitra_sankranti",
+      "name": "চৈত্রসংক্রান্তি",
+      "type": "hindu",
+      "note": "শুধু রাঙ্গামাটি, খাগড়াছড়ি ও বান্দরবান",
+      "regions": [
+        "রাঙ্গামাটি",
+        "রাঙামাটি",
+        "Rangamati",
+        "খাগড়াছড়ি",
+        "Khagrachari",
+        "Khagrachhari",
+        "বান্দরবান",
+        "Bandarban"
+      ]
+    },
+    {
+      "date": "2026-05-01",
+      "key": "buddha_purnima",
+      "name": "বুদ্ধ পূর্ণিমা (বৈশাখী পূর্ণিমা)",
+      "type": "buddhist"
+    },
+    {
+      "date": "2026-05-27",
+      "key": "eid_adha",
+      "name": "ঈদুল আজহা ছুটি",
+      "type": "muslim"
+    },
+    {
+      "date": "2026-05-28",
+      "key": "eid_adha",
+      "name": "ঈদুল আজহা ছুটি",
+      "type": "muslim"
+    },
+    {
+      "date": "2026-05-29",
+      "key": "eid_adha",
+      "name": "ঈদুল আজহা ছুটি",
+      "type": "muslim"
+    },
+    {
+      "date": "2026-05-30",
+      "key": "eid_adha",
+      "name": "ঈদুল আজহা ছুটি",
+      "type": "muslim"
+    },
+    {
+      "date": "2026-05-31",
+      "key": "eid_adha",
+      "name": "ঈদুল আজহা ছুটি",
+      "type": "muslim"
+    },
+    {
+      "date": "2026-06-26",
+      "key": "ashura",
+      "name": "পবিত্র আশুরা",
+      "type": "muslim"
+    },
+    {
+      "date": "2026-08-26",
+      "key": "eid_miladunnabi",
+      "name": "ঈদে মিলাদুন্নবী (সা.)",
+      "type": "muslim"
+    },
+    {
+      "date": "2026-09-04",
+      "key": "janmashtami",
+      "name": "জন্মাষ্টমী",
+      "type": "hindu"
+    },
+    {
+      "date": "2026-10-20",
+      "key": "durga_puja",
+      "name": "দুর্গাপূজা (নবমী)",
+      "type": "hindu"
+    },
+    {
+      "date": "2026-10-21",
+      "key": "durga_puja",
+      "name": "দুর্গাপূজা (বিজয়া দশমী)",
+      "type": "hindu"
+    },
+    {
+      "date": "2026-10-18",
+      "key": "durga_saptami",
+      "name": "মহাসপ্তমী",
+      "type": "hindu",
+      "off": false
+    },
+    {
+      "date": "2026-10-19",
+      "key": "durga_ashtami",
+      "name": "মহাঅষ্টমী",
+      "type": "hindu",
+      "off": false
+    },
+    {
+      "date": "2026-10-25",
+      "key": "lakshmi_puja",
+      "name": "লক্ষ্মীপূজা",
+      "type": "hindu",
+      "off": false
+    },
+    {
+      "date": "2026-11-08",
+      "key": "shyama_puja",
+      "name": "শ্যামাপূজা",
+      "type": "hindu",
+      "off": false
+    }
+  ]
+}

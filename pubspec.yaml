@@ -1,0 +1,58 @@
+name: my_calendar
+description: তিন ক্যালেন্ডার (ইংরেজি, বাংলা, আরবি) সহ ক্যালেন্ডার অ্যাপ। কোনো সাবস্ক্রিপশন নেই।
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: ^2.2.3
+  hijri: ^3.0.0
+  flex_color_picker: ^3.5.1
+  google_sign_in: ^6.2.2
+  googleapis: ^13.2.0
+  http: ^1.2.2
+  google_fonts: ^6.2.1
+  flutter_compass: ^0.8.1
+  flutter_local_notifications: ">=19.0.0 <20.0.0"
+  timezone: ^0.10.0
+  geolocator: ">=12.0.0 <15.0.0"
+  connectivity_plus: ">=6.0.0 <8.0.0"
+  sensors_plus: ">=7.1.1 <8.0.0"
+  flutter_svg: ^2.0.10+1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/holidays/
+    - assets/roza/
+  fonts:
+    - family: Kalpurush
+      fonts:
+        - asset: assets/fonts/Kalpurush.ttf
+    - family: SolaimanLipi
+      fonts:
+        - asset: assets/fonts/SolaimanLipi.ttf
+    - family: Siyam Rupali
+      fonts:
+        - asset: assets/fonts/SiyamRupali.ttf
+    - family: Akaash
+      fonts:
+        - asset: assets/fonts/Akaash.ttf
+    - family: Adorsho Lipi
+      fonts:
+        - asset: assets/fonts/AdorshoLipi.ttf
+    - family: BenSen
+      fonts:
+        - asset: assets/fonts/BenSen.ttf
+    - family: Ekushey Lohit
+      fonts:
+        - asset: assets/fonts/EkusheyLohit.ttf
+    - family: Al Qalam Quranic
+      fonts:
+        - asset: assets/fonts/AlQalamQuranic.ttf

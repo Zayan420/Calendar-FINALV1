@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_date_bg_0">#EDFDEF</color>
+    <color name="ic_date_bg_1">#E8F8FF</color>
+    <color name="ic_date_bg_2">#EAFCF7</color>
+    <color name="ic_date_bg_3">#FFF7E8</color>
+    <color name="ic_date_bg_4">#FFF1F7</color>
+    <color name="ic_date_bg_5">#FFF9EA</color>
+    <color name="ic_date_bg">#EDFDEF</color>
+</resources>
